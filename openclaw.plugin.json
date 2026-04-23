@@ -1,0 +1,31 @@
+{
+  "id": "privacy-filter",
+  "name": "Privacy Filter",
+  "description": "HIPAA-compliant de-identification using OpenAI's Privacy Filter model. Strips PII/PHI locally before sending to cloud LLMs. No BAA required.",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "port": {
+        "type": "number",
+        "description": "Server port for the privacy filter service",
+        "default": 9378
+      },
+      "autoStart": {
+        "type": "boolean",
+        "description": "Auto-start the privacy filter server with the Gateway",
+        "default": true
+      }
+    },
+    "additionalProperties": false
+  },
+  "uiHints": {
+    "port": {
+      "label": "Server Port",
+      "placeholder": "9378"
+    },
+    "autoStart": {
+      "label": "Auto-start server with Gateway"
+    }
+  }
+}

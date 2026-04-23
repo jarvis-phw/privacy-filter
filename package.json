@@ -1,0 +1,10 @@
+{
+  "name": "privacy-filter",
+  "version": "1.0.0",
+  "description": "HIPAA-compliant PII/PHI de-identification for AI agents using OpenAI's Privacy Filter model",
+  "main": "server.py",
+  "license": "MIT",
+  "openclaw": {
+    "extensions": ["plugin.ts"]
+  }
+}
